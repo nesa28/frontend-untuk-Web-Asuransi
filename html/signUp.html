@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up</title>
+    <link rel="stylesheet" href="../css/signup.css">
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+</head>
+<body>
+     <div class="form_container">
+        <h1>Sign Up</h1>
+        <div class="form">
+            <p> Nama Lengkap</p>
+            <input type="text" id="nama" minlength="3" maxlength="32" placeholder="Masukkan Nama"/>
+            
+            <div class="input_label">
+                <p> Email</p>
+                <ion-icon name="mail-outline"></ion-icon>
+            </div>
+            <input type="email" id="email" maxlength="30" placeholder="Masukkan Email" />
+        
+            <div class="input_label">
+                <p> Password</p>
+                <ion-icon name="lock-closed-outline"></ion-icon>
+            </div>
+            <input type="password" id="kataSandi" minlength="8" maxlength="20" placeholder="Masukkan Kata sandi"/>
+                
+            <div class="input_label">
+                <p> Konfirmasi Password</p>
+                <ion-icon name="lock-closed-outline"></ion-icon>
+            </div>
+            <input type="password" id="confkataSandi" minlength="8" maxlength="20" placeholder="Masukkan Kata sandi"/>
+
+            <div class="input_label">
+                <p> Nomor handphone</p>
+                <ion-icon name="call-outline"></ion-icon>
+            </div>
+            <input type="text" id="nohp" minlength="10" maxlength="16" placeholder="Masukkan Nomor HP" />
+        </div>    
+        <button type="button" id="tombol"><a href="login.html">Sign Up</a></button>  
+        <p>Sudah punya akun? <a href="login.html">Login</a></p>  
+    <script src="../Javascript/signUp.js"></script>
+    </div>
+</body>
+</html>

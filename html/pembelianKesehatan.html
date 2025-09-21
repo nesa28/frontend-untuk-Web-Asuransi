@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>pembelian produk</title>
+    <link rel="stylesheet" href="../css/pembelian.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bungee&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class ="header">   
+        <h1>AsuransiKita</h1>
+    </div>
+    <h2>Formulir Asuransi Kesehatan</h2>
+    <div class="form_container">
+        <div class="info">
+            <p> Nama Lengkap Sesuai KTP</p>
+            <input type="text" id="nama" maxlength="30" />
+            <p> Tanggal Lahir</p>
+            <input type="date" id="tglLahir"/>
+            <p> Pekerjaan</p>
+            <input type="text" id="kerja" maxlength="20"/>
+            <p> Apakah anda merokok? (ya/tidak)</p>
+            <label><input type="radio" name="merokok" value="1">Iya </label>
+            <label><input type="radio" name="merokok" value="0" checked>Tidak </label>
+            <p> Apa anda punya riwayat hipertensi? (ya/tidak)</p>
+            <label><input type="radio" name="hipertensi" value="1">Iya </label>
+            <label><input type="radio" name="hipertensi" value="0" checked>Tidak </label>
+            <p> Apa anda punya riwayat diabetes? (ya/tidak)</p>
+            <label><input type="radio" name="diabetes" value="1">Iya </label>
+            <label><input type="radio" name="diabetes" value="0" checked>Tidak </label>
+        </div>
+    </div>
+
+    <div class="hasil">
+        <h2>Premi per Tahun: <span id="premi">Rp 0</span></h2>
+    </div>  
+
+    <div class="button">
+        <button id="back">
+            <a href="produkKesehatan.html">Back</a>
+        </button>
+        <button id="checkout">
+            <a href="checkOut.html">Check Out</a>
+        </button>  
+    </div>
+
+    <script src="../Javascript/beliKes.js"></script>
+    <p class="copyright">Copyright &copy; 2025 AsuransiKita</p>
+</body>
+</html>

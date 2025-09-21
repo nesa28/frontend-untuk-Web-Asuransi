@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bungee&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/checkout.css">
+</head>
+<body>
+    <div class ="header">   
+        <h1>AsuransiKita</h1>
+    </div>
+    <h2>Halaman Check Out</h2>
+    <div class="riwayat">
+        <div>
+          <span>Produk Asuransi </span><strong id="infoProduk">Memuat...</strong>  
+        </div>
+        <div>
+            <span>Total Premi </span><strong id="infoPremi">Memuat...</strong>
+        </div>
+    </div>
+    <div class = "pembayaran">
+        <h3>Pilih Metode Pembayaran</h3>
+        <div class="opsi">
+            <label><input type="radio" name="pembayaran">Tranfer Bank</label>
+            <label><input type="radio" name="pembayaran">Kartu Kredit</label>
+            <label><input type="radio" name="pembayaran">E-Walet</label>
+            <label><input type="radio" name="pembayaran">BCA OneKlik</label>
+            <label><input type="radio" name="pembayaran">BRI Direct Debit</label>
+        </div>
+    </div>   
+    
+    <a href="histori.html"><button id="tombol">Bayar Sekarang</button></a>
+    
+    <script src="../Javascript/checkOut.js"></script>
+    <p class="copyright">Copyright &copy; 2025 AsuransiKita</p>
+</body>
+</html>

@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>pembelian produk</title>
+    <link rel="stylesheet" href="../css/pembelian.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bungee&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class ="header">   
+        <h1>AsuransiKita</h1>
+    </div>
+
+    <h2>Formulir Asuransi Mobil</h2>
+    <div class="form_container">
+        <div class="info">
+            <div>
+                <p> Merk Mobil</p>
+                <input type="text" id="merk" maxlength="30" />
+                <p> Jenis Mobil</p>
+                <input type="text" id="jenisMobil" maxlength="40"/>
+                <p> Tahun Pembuatan</p>
+                <input type="number" id="tahun" maxlength="4"/>
+                <p> Harga Mobil</p>
+                <input type="number" id="harga" min="0" />
+                <p> Nomor Plat Mobil</p>
+                <input type="text" id="platMobil" maxlength="40" />
+                <p> Nomor Mesin</p>
+                <input type="text" id="noMesin" maxlength="30" />
+                <p> Nomor Rangka</p>
+                <input type="text" id="noRangka" maxlength="30"  />
+                <p> Nama Pemilik</p>
+                <input type="text" id="namaPemilik" maxlength="30" />
+            </div>
+            
+            <div class="foto">
+                <div>
+                    <p> Foto Depan</p>
+                    <input type="file" id="fotoDepan" accept="image/*" />
+                </div>
+                <div>
+                    <p> Foto Belakang</p>
+                    <input type="file" id="fotoBelakang" accept="image/*" /> 
+                </div>
+                <div>
+                    <p> Foto Kiri</p>
+                    <input type="file" id="fotoKiri" accept="image/*" />    
+                </div>
+                <div>
+                    <p> Foto Kanan</p>
+                    <input type="file" id="fotoKanan" accept="image/*" />
+                </div>
+                <div>
+                    <p> Foto Dashboard</p>
+                <input type="file" id="fotoDashboard" accept="image/*" />
+                </div>
+                <div>
+                    <p> Foto Mesin</p>
+                    <input type="file" id="fotoMesin" accept="image/*" />
+                </div>
+                
+            </div>
+        </div>
+    </div>
+
+    <div class="hasil">
+        <h2>Premi per Tahun: <span id="premi">Rp 0</span></h2>
+    </div>
+    <div class="button">
+        <button id="back">
+            <a href="produkMobil.html">Back</a>
+        </button>
+        <button id="checkout">
+            <a href="checkOut.html">Check Out</a>
+        </button>  
+    </div>  
+    
+    <script src="../Javascript/beliMobil.js"></script>
+    <p class="copyright">Copyright &copy; 2025 AsuransiKita</p>
+</body>
+</html>

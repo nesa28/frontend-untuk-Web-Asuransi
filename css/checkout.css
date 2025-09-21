@@ -1,0 +1,106 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    border: none;
+    outline: none;
+    scroll-behavior: smooth;
+    font-family: "Poppins", sans-serif;
+}
+body{
+    margin-top:60px;
+    padding: 20px;
+}
+.header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100px; 
+    background: rgba(61, 117, 148, 0.7); 
+    backdrop-filter: blur(9px);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 1000; 
+    padding: 0 32px;
+}
+
+h1{
+    font-family: 'Bungee', sans-serif;
+    color:white;
+    letter-spacing: 2px;
+    text-shadow: 3px 3px 4px rgba(0, 0, 0, 0.5);
+    font-size: 50px;
+}
+
+h2{
+    margin:20px;
+    font-size: 24px;
+    padding:10px;
+    border-bottom: 1px solid #ccc;
+}
+h3{
+    margin-bottom:20px ;
+    font-size: 20px;
+    padding:0 10px;
+    border-bottom: 1px solid #ccc;
+}
+.riwayat,.pembayaran{
+    padding: 20px;
+    margin-top: 40px;
+    font-size:20px;
+    border:1px solid #bdbdbd;
+    margin-left: 20px;
+}
+.opsi label{
+    margin-left: 20px;
+    padding-bottom: 20px;
+    padding-top: 20px;
+}
+a{
+    text-decoration: none;
+    font-weight: bold;
+    color:rgb(53, 118, 158);
+    transition: color 0.3s;
+}
+a:hover{
+    color:rgb(76, 11, 120);
+}
+
+#tombol{
+    display:flex;
+    justify-content: flex-end;
+    font-size: 20px;
+    margin-top: 30px;
+    margin-left:20px;
+    margin-bottom: 40px;
+    padding: 9px 12px;
+    background-color: rgb(252, 249, 253);
+    border:2px solid rgb(175, 197, 203);
+}
+
+.copyright{
+    text-align: center;
+    padding-top: 10px;
+    font-size: 14px;
+}
+#daftarTransaksi{
+    padding: 20px;
+    margin-top: 20px;
+    margin-bottom: 30px;
+    font-size:13px;
+    border:1px solid #bdbdbd;
+    margin-left: 20px;
+}
+a button{
+    text-decoration: none;
+    font-weight: bold;
+    color:rgb(53, 118, 158);
+    transition: color 0.3s;
+    
+}
+a button:hover{
+    color:rgb(76, 11, 120);
+}
